@@ -1,0 +1,94 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #fdfdfd;
+  color: #000000;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #a0e7e5;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 1.2rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  background:#ffd93d ;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  min-height: 420px;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+  color: #b4aee8;
+}
+
+.card figure {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.card img:hover {
+  transform: scale(1.08);
+  filter: brightness(1.15) contrast(1.05);
+}
+
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.card a:hover {
+  color: #;
+  text-decoration: underline;
+}
+
+/
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #a0e7e5;
+  color: white;
+  font-size: 0.9rem;
+}
